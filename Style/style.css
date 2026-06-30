@@ -1,0 +1,186 @@
+*, html{
+    padding: 0;
+    margin: 0;
+}
+body{
+    max-width: 100%;
+    margin: 10px;
+    padding: 10px;
+}
+header {
+    width: 100%;
+    background: white;
+}
+hgroup h1{
+    color: white;
+    text-align: center;
+    font: bold 50px serif;
+    letter-spacing: 5px;
+    color: red;   
+}
+nav {
+    width: 100%;
+    background: red; 
+}
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+ul a {
+    text-decoration: none;
+    text-transform: capitalize;
+    color: white;
+    font: bold 15px sans-serif;
+    display: inline-block;
+    padding: 10px;
+}
+ul li {
+    list-style: none; 
+}
+ul li a:hover {
+    background: white;
+    color: red;
+    font-size: 16px;
+}
+.container {
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    box-sizing: border-box;
+    margin: 10px 0 0 0;    
+   
+}
+aside {
+    height: auto;
+    width: 25%;
+}
+aside ol li {
+    list-style: none; 
+    margin: 0 0 10px 0;   
+}
+
+aside li a {
+    text-decoration: none;
+   display: block;
+    padding: 10px;
+    box-shadow: 2px 2px 7px lightgrey;
+    text-transform: capitalize;
+    font: bold 14px sans-serif;
+    color: black;
+}
+aside a:hover {
+    padding-left: 15px;
+     box-shadow: 2px 2px 7px grey;
+
+}
+main {
+    height: auto;
+    width: 73%;
+    margin: 0 0 0 10px; 
+    background: ghostwhite;
+}
+div.spritainer{
+    margin: 10px;
+    width: 100%;
+}
+div .imagesprite {
+    width: 100%;
+}
+div.spritecon {
+    box-shadow: 1px 1px 7px grey;
+    width: 120px;
+    padding: 10px;
+    float: left;
+    margin: 10px 5px;
+    
+}
+.spritecon p {
+    color: red;
+    font: lighter 13px sans-serif;
+    text-align: center;
+    text-transform: capitalize;
+}
+div.spritecon:hover {
+    box-shadow: 1px 1px 7px black;
+}
+div.explore{
+    clear: both;
+    width: 100%;
+    padding: 30px 0 0 0;
+    text-align: center;   
+}
+
+div.explore a#phenom {
+   color: red;
+   background: white;
+   padding: 15px;
+   display: block;
+   letter-spacing: 3px;
+   font: bold 15px serif;
+   border: 1px solid lightgrey;  
+   border-radius: 0 0 10px 10px ;  
+}
+div.explore a#phenom:hover {
+    background: lightgray;
+    color: black;
+}
+section{    
+    height: auto;
+    width: 100%;
+    border: 1px solid grey;
+    margin: 10px 0;
+}
+.contexticle {
+display: flex;
+
+}
+div.context {
+    width: 60%;
+    text-indent: 20px;
+    padding: 10px;
+    text-align: justify;    
+}
+div.context p::first-letter {
+    font-size: 20px;
+}
+div.context p::after {
+    content: "- Read More...";
+    color: blue;
+    font: 13px italic;
+}
+summary {
+    margin: 20px 0;    
+}
+
+article {
+    width: 40%;
+    box-shadow: 1px 1px 7px grey;
+    background: ghostwhite;
+    margin: 10px;
+    padding: 10px;
+    
+}
+#artihead h2 {
+    text-align: center;
+    padding: 10px 0;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+.artimage {
+    max-width: 50%;    
+    min-width: 150px;
+    float: left;    
+}
+div.divarticle {
+    margin: 5px;
+}
+div.divarticle p {
+    text-align: justify;
+    font-size: 14px;
+}
+footer{
+    width: 100%;
+    text-align: center;
+    font: bold 16px sans-serif;
+    padding: 30px 0;
+    color: gray;
+}

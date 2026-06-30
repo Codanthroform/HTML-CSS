@@ -1,0 +1,185 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: auto;
+}
+
+header#headal{
+    
+    padding: 10px 0;
+    text-align: center;
+}
+#headal h1 {
+    letter-spacing: 3px;
+    font: bold 17px verdana;
+    color: blue;
+}
+
+#headal h5 {
+    font: lighter 13px courier;
+    letter-spacing: 7px;
+}
+
+nav#naval ol {
+    display: flex;
+    justify-content: space-evenly;
+    border-bottom: 1px solid blue;
+}
+#naval ol li {
+    list-style: none;
+}
+#naval li a {
+    text-decoration: overline;
+    display: inline-block ;
+    padding: 5px 10px 10px;
+    text-transform: capitalize;
+    color: blue;
+    font: bold 13px verdana;
+}
+#naval li a:hover {
+    color: white;
+    background-color: blue;
+    text-decoration: none;
+    border-radius: 5px 5px 0 0;
+}
+aside.asidal {
+    width: 20%;
+    height: auto;
+    float: left;
+}
+.asidal ul {
+   background: navy;    
+   position: sticky;
+    top: 0;
+}
+.asidal ul li {
+     list-style: none;
+     border-bottom: 1px inset rgba(25, 6, 119, 0.712);
+    }
+.asidal li a {    
+     display: block;
+     padding: 17px 0;
+     font: bold 15px courier;
+     text-decoration: none;
+     text-align: center;
+     text-transform: capitalize;
+     color: white;    
+}
+.asidal li a:hover {
+    background-color: rgba(57, 23, 179, 0.3);
+    padding-left: 5px;
+    
+}
+
+main.mainal {
+    width: 50%;
+    height: auto;
+    background: ghostwhite;
+    float: left;
+    padding: 10px;
+    box-sizing: border-box;
+    border-left: 1px solid lightgray;
+    border-right: 1px solid lightgray;
+}
+table {
+    background: white;
+}
+.mainal table, table td, table th {
+    border: 1px solid gray;
+    border-collapse: collapse;
+    width: 100%;
+}
+.main1 #maimg {
+    width: 60%;
+    margin: 0 10px 5px 0;
+    float: left;
+}
+main #maipg {
+    text-align: justify;
+    font: normal 14px sans-serif;
+    text-indent: 30px;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+    text-transform: capitalize;
+}
+table caption{
+    background: blue;
+    padding: 20px 0;
+    color: white;
+    font: bold 15px verdana;
+    text-transform: capitalize;
+}
+table tr:nth-child(6){
+   background: lightblue;
+    
+}
+section.sectional {
+    width: 30%;
+    height: 500px;
+    padding: 10px;
+    float: left;
+   
+}
+.secform {
+   background: white;
+   position: sticky;
+}
+
+form {
+    text-align: center;   
+
+}
+.secform #formpg {
+    text-align: center;
+    padding: 20px 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    color: blue;
+}
+.secform input[type="text"], .secform input[type="password"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid lightgray;
+    max-width: 90%;    
+}
+.secform input[type="submit"]{
+    padding: 5px;
+    font: bold 11px verdana;
+}
+.secform #radi {
+    font: normal 12px sans-serif;
+    vertical-align: 2px;    
+}
+
+.sector #secimg {
+     width: 100%;    
+}
+
+.sector1 p, .sector2 p {
+    padding: 10px;
+    text-align: justify;
+    font: normal 14px sans-serif;
+}
+section div.sector{
+    height: auto;
+    width: 100%;
+    box-shadow: 2px 2px 10px lightgray;
+    border: 1px solid lightgray;
+    background: white;
+    margin: 0 0 30px;
+}
+footer#footal {
+    padding: 50px;
+    width: 100%;
+    background: black;
+     clear: both;
+     text-align: center;
+     color: white;
+     font: lighter 13px courier;
+}

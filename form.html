@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+    <title> Re Simplon Form Page</title>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keyword" content="HTML, CSS, Form">
+    <meta name="description" content="Basic HTML and CSS Form Page">
+    <meta name="author" content="Shehu Habeeb">
+
+    <link rel="stylesheet" type="text/css" href="Style/form.css">
+    </head>
+
+    <body>
+       <form action="" id="formal">
+        <fieldset>
+            <legend>Personal Information:</legend>
+        <label for="fname">First Name:</label>
+        <input type="text" name="fname" value="" id="fname" placeholder="enter first name here" required>
+        <br>
+        <label for="lname">Last Name:</label>
+        <input type="text" name="lname" value="" id="lname" placeholder="enter last name here" required>
+        <br>
+        <label for="pwd">Password:</label>
+        <input type="password" name="pwd" value="" id="pwd" placeholder="enter password here" minlength="6" maxlength="10" required>
+        <br>
+        <label for="mail">Email:</label>
+        <input type="email" name="mail" value="" id="mail" placeholder="enter email here" required>
+        <br>
+        <label for="gsm">Phone Number:</label>
+        <input type="tel" name="gsm" value="" id="gsm" placeholder="enter telephone here" pattern="[0-9](1)-[0-9](3)-[0-9](3)-[0-9](4)" required>
+        <br>
+        <label for="num">Item Number:</label>
+        <input type="number" name="num" value="" id="num" placeholder="enter Number Here" min="1" max="10" required>
+        <br>
+         </fieldset>
+         <br>
+         <fieldset>
+            <legend>Business Information:</legend>
+        <label for="rng">Item Range:</label>
+        <input type="range" name="rng" value="50" id="rng" min="0" max="100" step="10" required>
+        <br>
+        <label for="clr">Pick Color:</label>
+        <input type="color" name="clr" value="" id="clr" required>
+        <br>
+        <label for="date">Select Date:</label>
+        <input type="date" name="date" value="" id="date" required>
+        <br>
+        <label for="time">Select Time:</label>
+        <input type="time" name="time" value="" id="time" required>
+        <br>
+        <label for="datetime-local">Select DateTime-Local:</label>
+        <input type="datetime-local" name="datetime-local" value="" id="datetime-local" required>
+        <br>
+        <label for="week">Select Week:</label>
+        <input type="week" name="week" value="" id="week" required>
+        <br>
+        <label for="month">Select Month:</label>
+        <input type="month" name="month" value="" id="month" required>
+        <br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Domestic Information:</legend>
+        <label for="file">Select File:</label>
+        <input type="file" name="file" value="" id="file" multiple required>
+        <br>         
+        <label for="textarea">Comment: </label>
+        <textarea name="textarea" id="textarea" placeholder="Comment Here..." rows="10" cols="30"></textarea>
+        <br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Academic Information:</legend>
+        <label for="select">Select Item: </label>
+        <select name="select" id="select">
+            <optgroup label="Good-side">
+            <option value="">Love</option>
+            <option value="">peacefulness</option>
+            <option value="">gratitude</option>
+            </optgroup>
+            <optgroup label="Bad-side">
+            <option value="">apology</option>
+            <option value="">hatred</option>
+            <option value="">kindness</option>
+            </optgroup>
+        </select>
+        <br><hr>
+        <label for="money">Money:</label>
+        <input type="checkbox" name="checkbox" value="" id="money" required> --
+        <label for="love">Love:</label>
+        <input type="checkbox" name="checkbox" value="" id="love" required>
+        <br><hr>
+        <label for="male">Male:</label>
+        <input type="radio" name="gender" value="" id="male" required>
+        <label for="female">Female:</label>
+        <input type="radio" name="gender" value="" id="female" required>
+        <br><hr>
+        <label for="list">Suggested List:</label>
+        <input list="lister"  id="list" value="" placeholder="enter list here" required>
+        <datalist id="lister">
+            <option value="codanthroform">
+            <option value="xeudet">
+            <option value="xeubech">
+            <option value="philterxel">
+        </datalist>
+        <br>
+        <label for="search">Search:</label>
+        <input type="search" name="search" value="" id="search" placeholder="enter search here">
+        <br>
+        <label for="url">Website:</label>
+        <input type="url" name="site" value="" id="url" placeholder="enter site here">
+        <br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Submission Information:</legend>
+        <label for="submit">Submit Button:</label>
+        <input type="submit" name="submit" value="Submit" id="submit">
+        <br>
+        <label for="reset">Reset Button:</label>
+        <input type="reset" name="reset" value="Reset" id="reset">
+        </fieldset>
+        </form>
+        <hr>
+        <a href="indexII.html"><button>Back To Home Page</button></a>
+       <br><br><br>
+    </body>
+</html>
